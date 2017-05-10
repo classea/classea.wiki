@@ -1,4 +1,4 @@
 ## Apps
 - [[Base|base]]
-- [[Identidades|identidade]]
-- [[Cadastro de Produtos|cadastro_produto]]
+- [[Identidades|Identidades]]
+- [[Cadastro de Produtos|Cadastro de Produtos]]
